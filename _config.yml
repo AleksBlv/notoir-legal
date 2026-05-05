@@ -1,0 +1,25 @@
+title: Notoir — Legal
+description: Privacy Policy and Terms of Service for the Notoir journaling app
+theme: jekyll-theme-cayman
+permalink: pretty
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+include:
+  - privacy
+  - terms
+
+# Suppress GitHub Pages warnings about missing front matter
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+
+# Disable footer "hosted on GitHub" injection — we'll add our own
+github:
+  is_user_page: false
